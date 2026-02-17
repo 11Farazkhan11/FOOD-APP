@@ -1,0 +1,26 @@
+{
+  "name": "food_app",
+  "version": "1.0.0",
+  "description": "our food app",
+  "main": "App.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/11Farazkhan11/FOOD-APP.git"
+  },
+  "author": "Faraz",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/11Farazkhan11/FOOD-APP/issues"
+  },
+  "homepage": "https://github.com/11Farazkhan11/FOOD-APP#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
